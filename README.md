@@ -14,7 +14,7 @@ Donations are very much appreciated, but never required: ☕ [ko-fi.com/mercuryu
 
 ## Download
 
-- [Download 1.0 (.zip)](downloads/LufiaII-3DS-v1.0.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
+- [Download 1.0 (.zip)](https://github.com/MercuryUwU/lufia-2-3ds/raw/main/downloads/LufiaII-3DS-v1.0.zip): `.cia` for FBI and `.3dsx` for the Homebrew Launcher.
   SHA-256 `e7275f633930215dd9d47f9477c812a8301effcfa5d2db99a584f6480009d534`
 
 **No ROM is included.** You need your own copy: Lufia II: Rise of the Sinistrals (USA), 2.5 MB, SHA-1 `a89931c1f29b161b8be717dfab4a4adb54b42b84`.
